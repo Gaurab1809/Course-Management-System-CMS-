@@ -1,0 +1,36 @@
+%{
+#include <stdio.h>
+#include <stdlib.h>
+
+int result = 0;
+int current_value = 0;
+char current_operator = '+';
+%}
+
+%%
+[0-9]+        {
+                  current_value = atoi(yytext);
+                  switch (current_operator) {
+                    case '+':
+                      result += current_value;
+                      break;
+                    case '*':
+                      result *= current_value;
+                      break;
+                  }
+               }
+
+[+*]          { current_operator = yytext[0]; }
+
+\n            { /* End of input */ return 0; }
+
+.             { /* Ignore other characters */ }
+
+%%
+
+int main() {
+    printf("Enter an expression (like 2*3+4): ");
+    yylex();
+    printf("Result: %d\n", result);
+    return 0;
+}
