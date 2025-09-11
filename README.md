@@ -47,14 +47,23 @@ You need the following tools installed on your system:
 1. Clone the repository:
    git clone https://github.com/Gaurab1809/Course-Management-System-CMS-.git
    cd Course-Management-System-CMS-
+
 Compile the code:
+
 g++ CMS.cpp -o cms
+
 If there are multiple .cpp files, compile them together:
+
 g++ *.cpp -o cms
+
 Running the Program
+
 Run the compiled executable:
+
 ./cms
+
 Usage
+
 When the program starts, you’ll see a menu like this:
 
 ===== Course Management System =====
@@ -68,6 +77,7 @@ When the program starts, you’ll see a menu like this:
 
 
 Select option: _
+
 Add Course → Enter ID, name, and credit hours to add a new course
 
 Update Course → Modify existing course details
@@ -83,12 +93,19 @@ View Students → Display stored student data
 Project Structure
 
 Course-Management-System-CMS-/
+
 ├── CMS.cpp              # Main program source file
+
 ├── courses.txt          # Stores course data
+
 ├── students.txt         # Stores student data
+
 ├── Admin_Info/          # (Optional) Admin-related files
+
 ├── Student_Info/        # (Optional) Student details
+
 ├── Courses_Info/        # (Optional) Course details
+
 └── README.md            # Documentation file
 
 Data Persistence
@@ -97,6 +114,7 @@ When you add or update data, changes are immediately written to these files.
 On restart, the program loads data from these files, so your work is never lost.
 
 Future Enhancements
+
 Improve input validation (avoid duplicates, invalid IDs, etc.)
 
 Add authentication system (admin login before modifications)
