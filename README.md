@@ -1,6 +1,6 @@
 <!-- Logo -->
 <p align="center">
-  <img src="CMS_Logo.png" alt="CMS Logo" width="400"/>
+  <img src="CMS_Logo.png" alt="CMS Logo" width="1100"/>
 </p>
 
 <!-- Title Banner -->
