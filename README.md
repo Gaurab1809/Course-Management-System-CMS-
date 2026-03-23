@@ -1,70 +1,95 @@
-# Course Management System (CMS)
+<!-- Logo -->
+<p align="center">
+  <img src="CMS_Logo.png" alt="CMS Logo" width="400"/>
+</p>
 
-A console-based **C++ project** for managing courses and student enrollment.  
-This project demonstrates **file handling, OOP concepts, and menu-driven programming** to perform essential course operations such as adding, updating, deleting, and viewing data.
+<!-- Title Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&text=%F0%9F%93%9D%20Course%20Management%20System%20(CMS)&fontSize=36&width=1200&height=150&color=0:FFA500,100:FF4500" width="100%"/>
+</p>
 
----
+<h3 align="center">
+  <b style="color:purple;">🎓 Manage Courses and Student Enrollment Efficiently</b>
+</h3>
 
-## Table of Contents
+<h3 align="center">
+  <b>💻 Console-based C++ Project</b>
+</h3>
 
-- [Features](#features)  
-- [Getting Started](#getting-started)  
-  - [Prerequisites](#prerequisites)  
-  - [Building / Compilation](#building--compilation)  
-  - [Running the Program](#running-the-program)  
-- [Usage](#usage)  
-- [Project Structure](#project-structure)  
-- [Data Persistence](#data-persistence)  
-- [Future Enhancements](#future-enhancements)  
-- [Contributing](#contributing)  
-- [License](#license)  
-- [Author](#author)
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Platform-Console-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge">
+</p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## Features
+<!-- Overview / Abstract Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&text=CMS%20Overview&fontSize=32&width=1200&height=130&color=0:36BCF7,100:0f2027" width="100%">
+
+**Course Management System (CMS)** is a **console-based C++ application** for managing courses and student enrollment.  
+It demonstrates **OOP concepts, file handling, and menu-driven programming** to perform operations like adding, updating, deleting, and viewing courses and student data.
+
+The project provides **persistent data storage** using text files and is an **excellent beginner-friendly C++ project** for learning structured programming.  
+
+**Keywords:** C++, Console Application, File Handling, OOP, Course Management, Student Enrollment, Menu-driven Programming.  
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- Introduction Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&text=CMS%20Introduction&fontSize=32&width=1200&height=130&color=0:FF416C,100:FF4B2B" width="100%">
+
+Managing courses and student enrollments manually can be tedious and error-prone.  
+**CMS** provides a **simple, menu-driven interface** to:
 
 - Add, update, delete, and view **courses**  
-- Manage **students**: add and view student details  
-- Simple **menu-driven interface** for easy navigation  
-- Persistent storage of courses and students using **text files**  
-- Implementation of **OOP principles** (classes, objects, encapsulation)  
-- Beginner-friendly project for practicing **C++ and file I/O**  
+- Manage **student information**  
+- Store data **persistently** using text files  
+- Apply **OOP principles** for clean code structure  
 
----
+This project is ideal for **learning C++ programming, file I/O, and basic project structure**.
 
-## Getting Started
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- Features Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&text=%F0%9F%9A%80%20Features&fontSize=32&width=1200&height=130&color=0:00F260,100:0575E6" width="100%">
+
+- 📚 Add, update, delete, and view **courses**  
+- 👩‍🎓 Add and view **student details**  
+- 🖥️ Simple **menu-driven console interface**  
+- 💾 Persistent storage using **text files**  
+- 🏗️ Demonstrates **OOP principles**: classes, objects, encapsulation  
+- ✅ Beginner-friendly for practicing **C++ and file handling**  
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- Getting Started Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&text=%F0%9F%9B%BA%20Getting%20Started&fontSize=32&width=1200&height=130&color=0:FF416C,100:FF4B2B" width="100%">
 
 ### Prerequisites
-
-You need the following tools installed on your system:
-
-- **C++ Compiler** (g++, clang++, or MSVC) supporting C++11 or later  
-- A terminal or command prompt  
+- 💻 **C++ Compiler** (g++, clang++, or MSVC) supporting C++11 or later  
+- 🖥️ Terminal / Command Prompt  
 
 ### Building / Compilation
+1. Clone the repo:
 
-1. Clone the repository:
-   git clone https://github.com/Gaurab1809/Course-Management-System-CMS-.git
-   cd Course-Management-System-CMS-
-
+```bash
+git clone https://github.com/Gaurab1809/Course-Management-System-CMS-.git
+cd Course-Management-System-CMS-
+```
 Compile the code:
-
+```bash
 g++ CMS.cpp -o cms
-
-If there are multiple .cpp files, compile them together:
-
+```
+If multiple .cpp files:
+```bash
 g++ *.cpp -o cms
-
+```
 Running the Program
-
-Run the compiled executable:
-
+```bash
 ./cms
-
-Usage
-
-When the program starts, you’ll see a menu like this:
+```
+You will see a menu:
 
 ===== Course Management System =====
 1. Add Course
@@ -75,75 +100,78 @@ When the program starts, you’ll see a menu like this:
 6. View Students
 0. Exit
 
+Select an option and follow prompts.
 
-Select option: _
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"> 
 
-Add Course → Enter ID, name, and credit hours to add a new course
+<!-- Project Structure Banner --> 
+<img src="https://capsule-render.vercel.app/api?type=waving&text=%F0%9F%93%9A%20Project%20Structure&fontSize=32&width=1200&height=130&color=0:36BCF7,100:0f2027" width="100%">
 
-Update Course → Modify existing course details
-
-Delete Course → Remove a course by ID
-
-View Courses → Display a list of all available courses
-
-Add Student → Register new student details
-
-View Students → Display stored student data
-
-Project Structure
-
+```bash
 Course-Management-System-CMS-/
-
 ├── CMS.cpp              # Main program source file
-
 ├── courses.txt          # Stores course data
-
 ├── students.txt         # Stores student data
-
-├── Admin_Info/          # (Optional) Admin-related files
-
+├── Admin_Info/          # (Optional) Admin files
 ├── Student_Info/        # (Optional) Student details
-
 ├── Courses_Info/        # (Optional) Course details
+└── README.md            # Documentation
+```
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"> 
 
-└── README.md            # Documentation file
+<!-- Data Persistence Banner --> 
+<img src="https://capsule-render.vercel.app/api?type=waving&text=%F0%9F%93%84%20Data%20Persistence&fontSize=32&width=1200&height=130&color=0:00F260,100:0575E6" width="100%">
 
-Data Persistence
-All data (courses and students) is stored in text files (courses.txt, students.txt).
-When you add or update data, changes are immediately written to these files.
-On restart, the program loads data from these files, so your work is never lost.
+All data (courses and students) is stored in text files (courses.txt, students.txt).   
+Changes are written immediately to the files, and reloaded on restart.
 
-Future Enhancements
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"> 
 
-Improve input validation (avoid duplicates, invalid IDs, etc.)
+<!-- Future Enhancements Banner --> 
 
-Add authentication system (admin login before modifications)
+<img src="https://capsule-render.vercel.app/api?type=waving&text=%F0%9F%94%AE%20Future%20Enhancements&fontSize=32&width=1200&height=130&color=0:00F260,100:0575E6" width="100%">
 
-Store data in binary files or SQLite database instead of plain text
+✅ Improve input validation (avoid duplicates/invalid IDs)  
+🔐 Add authentication system for admin actions  
+💾 Store data in binary files or SQLite   
+📊 Generate reports (students per course, statistics)    
+🏗️ Modular code: header (.h) + implementation (.cpp)   
+🖥️ Add GUI or web version for usability   
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"> 
 
-Generate reports (students per course, course statistics, etc.)
+<!-- Contributing Banner --> 
+<img src="https://capsule-render.vercel.app/api?type=waving&text=%E2%9C%8A%20Contributing&fontSize=32&width=1200&height=130&color=0:6A82FB,100:FC5C7D" width="100%">
 
-Separate code into header (.h) and implementation (.cpp) files for better modularity
-
-Add a GUI interface or web version for usability
-
-Contributing
 Contributions are welcome! 🎉
 
-Fork the repository
+1. Fork the repository
+2. Create a branch (feature-branch)
+3. Commit your changes
+4. Push to your fork
+5. Open a Pull Request
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-Create a new branch (feature-branch)
+<!-- License Banner --> 
+<img src="https://capsule-render.vercel.app/api?type=waving&text=%F0%9F%93%87%20License&fontSize=32&width=1200&height=130&color=0:FF416C,100:FF4B2B" width="100%">
 
-Commit your changes
-
-Push to your fork
-
-Open a Pull Request
-
-License
 This project is licensed under the MIT License.
 You are free to use, modify, and distribute with proper attribution.
 
-Author
-Gaurab1809
-GitHub: Gaurab1809
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"> 
+
+<!-- Author Banner --> 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&text=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20Author&fontSize=32&width=1200&height=130&color=0:6A82FB,100:FC5C7D" width="100%">
+
+### A. K. M. Masudur Rahman (Gaurab)
+
+🎓 Department of Computer Science and Engineering (CSE)   
+🏫 Bangladesh Army University of Science and Technology (BAUST), Saidpur    
+📧 Emaill: akmmasudurrahmangaurab@gmail.com   
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- Support Banner --> 
+<img src="https://capsule-render.vercel.app/api?type=waving&text=%E2%AD%90%20Support&fontSize=32&width=1200&height=130&color=0:FF416C,100:FF4B2B" width="100%">
+
+If you like this project, consider giving it a ⭐ on GitHub!
